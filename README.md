@@ -25,6 +25,8 @@ from django.contrib import admin
 from .models import swiggy,swiggyAdmin
 admin.site.register(swiggy,swiggyAdmin)
 
+models.py
+
 from django.db import models
 from django.contrib import admin
 class swiggy(models.Model):
