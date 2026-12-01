@@ -20,6 +20,7 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 books
 
 ## PROGRAM
+~~~
 admin.py
 
 from django.contrib import admin
@@ -38,7 +39,7 @@ class swiggy(models.Model):
 
 class swiggyAdmin(admin.ModelAdmin):
     list_display=('fno','fname','price','rating')
-
+~~~
 
 ## OUTPUT
 ![alt text](<Screenshot 2026-12-01 135451-1.png>)
