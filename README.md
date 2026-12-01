@@ -1,13 +1,8 @@
 # Ex02 Django ORM Web Application
-## Date: 
+## Date: 01-12-2026
 
 ## AIM
 To develop a Django Application to store and retrieve data from a E-Commerce Website Database for Amazon or Flipkart using Object Relational Mapping(ORM).
-
-
-## ENTITY RELATIONSHIP DIAGRAM
-
-
 
 ## DESIGN STEPS
 
@@ -24,13 +19,26 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 books
 
 ## PROGRAM
+admin.py
 
+from django.contrib import admin
+from .models import swiggy,swiggyAdmin
+admin.site.register(swiggy,swiggyAdmin)
+
+from django.db import models
+from django.contrib import admin
+class swiggy(models.Model):
+    fno=models.IntegerField()
+    fname=models.CharField(max_length=100)
+    price=models.IntegerField()
+    rating=models.FloatField()
+
+class swiggyAdmin(admin.ModelAdmin):
+    list_display=('fno','fname','price','rating')
 
 
 ## OUTPUT
-
-Include the screenshot of your admin page.
-
+![alt text](<Screenshot 2026-12-01 135451-1.png>)
 
 ## RESULT
 Thus the program for creating E-commerce website database using ORM hass been executed successfully
